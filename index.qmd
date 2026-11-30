@@ -51,10 +51,6 @@ UFMG | -
 UEPB | -
 :::
 
-::: {.g-col-4} 
-**Técnico em Planejamento e Controle da Produção Subsequente**
-IFSULDEMINAS | -
-:::
 
 ::: {.g-col-4}
 **Especialização em Ensino de Matemática para o Ensino Médio**  
@@ -77,7 +73,7 @@ UFCG | 2015
 **Bolsista de Iniciação Científica (PIBIC/UEPB)**
 
 **Objetivo Principal:**  
-Avaliar a qualidade das bases públicas do **SIVEP-Gripe (DATASUS)** de 2020 a 2026, focando em critérios de integridade, consistência temporal, cobertura e confiabilidade para subsidiar a Tomada de Decisão Orientada por Dados (DDDM).
+Avaliar a qualidade das bases públicas do **SIVEP-Gripe (DATASUS)** de 2020 a 2026, focando em critérios de integridade, consistência temporal e confiabilidade para subsidiar a Tomada de Decisão Orientada por Dados (DDDM).
 
 **Abordagem Prática e Recorte:**  
 Construção de uma base analítica otimizada focando nas internações por COVID-19 nas 5 Unidades Federativas (UFs) de maior volume da Região Nordeste, reduzindo o custo computacional de processamento.
@@ -89,6 +85,28 @@ Construção de uma base analítica otimizada focando nas internações por COVI
 **Análise Exploratória (EDA):** Uso de histogramas e boxplots para detecção de valores atípicos (outliers) e análise de consistência temporal;
 
 **Testes Não Paramétricos:** Aplicação de testes de **Qui-Quadrado** (variáveis categóricas), **Mann-Whitney** (comparação entre dois grupos) e **Kruskal-Wallis** (múltiplos grupos).
+:::
+
+::: {.project-card .project}
+### Índice Piloto de Confiabilidade para Avaliação da Qualidade de Dados Administrativos em Saúde
+**Projeto de Iniciação Científica (PIBIC/UEPB – 2026/2027)**
+
+**Objetivo Principal:**  
+Propor e aplicar um Índice Piloto de Confiabilidade dos Dados Administrativos em Saúde (ICDA), capaz de sintetizar diferentes dimensões da qualidade dos registros em uma medida única, contribuindo para o monitoramento e aprimoramento da qualidade das bases de dados administrativas em saúde.
+
+**Abordagem Prática e Recorte:**  
+Desenvolvimento de uma proposta metodológica de avaliação da confiabilidade de dados administrativos do Sistema Único de Saúde (SUS), a partir da seleção e aplicação de indicadores de qualidade, buscando integrar diferentes aspectos dos registros em uma medida sintética.
+
+**Metodologia Estatística Aplicada (via Linguagem R):**
+
+**Revisão da Literatura:** Identificação das dimensões relevantes da qualidade de dados administrativos e seleção de indicadores mensuráveis;
+
+**Indicadores de Qualidade:** Avaliação das dimensões de completude, validade, consistência e duplicidade dos registros;
+
+**Construção do Índice (ICDA):** Combinação dos quatro indicadores por meio de média aritmética simples, com pesos iguais, produzindo uma medida entre 0 e 1;
+
+**Aplicação e Avaliação:** Aplicação do índice em uma base administrativa de saúde do SUS, com análise descritiva e interpretação dos resultados segundo faixas de confiabilidade previamente estabelecidas.
+
 :::
 
 :::

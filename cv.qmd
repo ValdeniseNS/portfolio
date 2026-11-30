@@ -75,16 +75,65 @@ Sys.setlocale("LC_CTYPE", "pt_BR.UTF-8")
   * Período: Anos Letivos de 2016 e 2017
   * Funções: Ensino de Matemática no Ensino Fundamental (6° a 9° ano) e EJA; Monitora Voluntária do Projeto Mais Educação
 
+
 ## Qualificação e Atividades Complementares
 
-* **Voluntária em Projeto de Extensão - Circo da Ciência**
-  * Título: Circo da Ciência – Experimentação para Contextualização
-  * Instituição: Universidade Federal de Campina Grande (UFCG)
-  * Carga horária: 192 horas | Ano: 2013
-  * Descrição: Espaço itinerante com apresentações de experimentos de Química, Física, Biologia e Matemática nas escolas.
+::: {.activity-grid}
 
-* **Voluntária em Projeto de Extensão - Pré-Vestibular**
-  * Título: Curso Pré-Vestibular Solidário
-  * Instituição: Universidade Federal de Campina Grande (UFCG)
-  * Carga horária: 120 hours | Ano: 2013
-  * Descrição: Professora da disciplina de Matemática.
+::: {.activity-card}
+### Monitora de Inferência Estatística
+
+<span class="activity-tag">Bolsista</span>
+
+**Instituição:** Universidade Estadual da Paraíba (UEPB)
+
+**Período:** 2025–2026
+
+**Carga horária:** 210 horas
+
+**Atuação:** Monitoria acadêmica na disciplina de Inferência Estatística.
+:::
+
+::: {.activity-card}
+### Monitora
+
+<span class="activity-tag">Voluntária</span>
+
+**Instituição:** Universidade Estadual da Paraíba (UEPB)
+
+**Período:** 2026
+
+**Carga horária:** 120 horas
+
+**Atuação:** Monitoria acadêmica.
+:::
+
+::: {.activity-card}
+### Circo da Ciência – Experimentação para Contextualização
+
+<span class="activity-tag">Projeto de Extensão | Voluntária</span>
+
+**Instituição:** Universidade Federal de Campina Grande (UFCG)
+
+**Ano:** 2013
+
+**Carga horária:** 192 horas
+
+**Atuação:** Participação em espaço itinerante com apresentações de experimentos de Química, Física, Biologia e Matemática nas escolas.
+:::
+
+::: {.activity-card}
+### Curso Pré-Vestibular Solidário
+
+<span class="activity-tag">Projeto de Extensão | Voluntária</span>
+
+**Instituição:** Universidade Federal de Campina Grande (UFCG)
+
+**Ano:** 2013
+
+**Carga horária:** 120 horas
+
+**Atuação:** Professora da disciplina de Matemática.
+:::
+
+:::

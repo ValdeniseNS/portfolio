@@ -14,14 +14,50 @@ format:
 **Coordenação:** Profª. Dra. Érika Fialho Morais Xavier  
 
 **Objetivo**  
-Avaliar a qualidade das bases públicas do **SIVEP-Gripe (DATASUS)** de 2020 a 2026, focando em critérios de integridade, consistência temporal, cobertura e confiabilidade para subsidiar a Tomada de Decisão Orientada por Dados (DDDM).
+Avaliar a qualidade das bases públicas do **SIVEP-Gripe (DATASUS)** de 2020 a 2026, focando em critérios de integridade, consistência temporal e confiabilidade para subsidiar a Tomada de Decisão Orientada por Dados (DDDM).
 
 **Equipe**
 - Profª. Dra. Érika Fialho Morais Xavier  
-- Valdenise N Santos  
+- Valdenice Noberto dos Santos  
 
 **Resultados Esperados**
 - Submissão de 1 artigo  
 
 :::
 
+::: {.project}
+
+### Índice Piloto de Confiabilidade para Avaliação da Qualidade de Dados Administrativos em Saúde
+
+**Financiador:** CNPq – PIBIC/UEPB  
+**Período:** 2026–2027  
+**Coordenação:** Profª. Dra. Érika Fialho Morais Xavier  
+
+**Objetivo**  
+Propor e aplicar um Índice Piloto de Confiabilidade dos Dados Administrativos em Saúde (ICDA), capaz de sintetizar diferentes dimensões da qualidade dos registros em uma medida única, contribuindo para o monitoramento e aprimoramento da qualidade das bases de dados administrativas em saúde.
+
+**Abordagem Metodológica**  
+Desenvolvimento de uma proposta metodológica de avaliação da confiabilidade de dados administrativos do Sistema Único de Saúde (SUS), a partir da seleção e aplicação de indicadores de qualidade.
+
+**Dimensões Avaliadas**
+- Completude;
+- Validade;
+- Consistência;
+- Duplicidade.
+
+**Metodologia**
+- Revisão da literatura para definição das dimensões e indicadores;
+- Seleção de indicadores mensuráveis de qualidade;
+- Construção do ICDA por meio da média aritmética simples das quatro dimensões;
+- Aplicação e análise descritiva dos resultados utilizando a linguagem R.
+
+**Equipe**
+- Profª. Dra. Érika Fialho Morais Xavier
+- Valdenice Noberto dos Santos
+
+**Resultados Esperados**
+- Desenvolvimento e aplicação do Índice Piloto de Confiabilidade dos Dados Administrativos em Saúde (ICDA);
+- Identificação de fragilidades e subsídios para o aprimoramento da qualidade dos dados;
+- Produção científica e divulgação dos resultados.
+
+:::
